@@ -62,7 +62,7 @@ jobs:
           find ./_site -type f -name "*.html" -exec sudo sed -i 's|<h1><a href="https://ff137.github.io/bitstamp-btcusd-minute-data/"|<h1><a href="https://github.com/ff137/bitstamp-btcusd-minute-data/"|g' {} +
 
       - name: Upload Artifact for Deployment
-        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
 
   # Deployment job
   deploy:
